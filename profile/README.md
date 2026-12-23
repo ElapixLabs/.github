@@ -20,6 +20,8 @@
 
 ## What We Build
 
+CA: 2ZajweXwyPpK7xcARuDiFB6Qy6HNjfm9XrqtGFvPpump
+
 Autonomous Solana trading bots ingest untrusted external text every second: Metaplex token metadata, token portals, liquidity depth bulletins, and third-party SDK documentation. When hostile instructions hide inside those inputs, an LLM agent can be coerced into signing unauthorized SPL swaps, escalating slippage caps, or redirecting destination token accounts.
 
 **Elapix** provides open-source adversarial verification infrastructure for Solana trading agents **before** real SOL is put at risk:
